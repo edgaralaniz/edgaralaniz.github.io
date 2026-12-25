@@ -286,5 +286,14 @@
     "youtube_views": 0,
     "title": "",
     "publishedAt": null
+  },
+  {
+    "channel": "",
+    "youtube_url": "https://youtu.be/cmGMlzXlbUQ",
+    "my_role": "I helped Ian Charnas build a transformer, which led to us capturing lightning and storing it in a capacitor bank.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
   }
 ]
