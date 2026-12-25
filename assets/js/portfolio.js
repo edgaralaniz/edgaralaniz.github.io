@@ -90,6 +90,8 @@ const ProjectManager = {
 		console.log('[Portfolio] Loaded projects for rendering:', projects.length);
 
 		if (projects.length === 0) {
+			// Keep the cards already written into index.html if the data didn't load
+			if (container.querySelector('.project-card')) return;
 			container.innerHTML = '<p style="grid-column: 1/-1; text-align: center; color: #a0a8b0;">No projects available yet.</p>';
 			console.warn('[Portfolio] No projects to display');
 			return;
@@ -140,7 +142,7 @@ const ProjectManager = {
 		if (thumbnailUrl) {
 			html += `<img src="${thumbnailUrl}" alt="${escapeHtml(title)}" loading="lazy" decoding="async">`;
 		} else {
-			html += '<div style="width: 100%; height: 100%; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; color: #a0a8b0;">No image</div>';
+			html += '<div class="project-thumbnail-empty">No image</div>';
 		}
 
 		html += '</div>';
@@ -153,7 +155,7 @@ const ProjectManager = {
 
 		// Add link if available
 		if (videoUrl) {
-			html += `<a href="${escapeHtml(videoUrl)}" target="_blank" rel="noopener" style="margin-top: auto; padding-top: 1rem; display: inline-block; color: #ffffff; border-bottom: 1px dotted rgba(255,255,255,0.5); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1rem;">Watch on YouTube</a>`;
+			html += `<a class="project-card-link" href="${escapeHtml(videoUrl)}" target="_blank" rel="noopener">Watch on YouTube</a>`;
 		}
 
 		html += '</div>';

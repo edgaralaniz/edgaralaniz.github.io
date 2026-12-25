@@ -118,6 +118,9 @@ jobs:
           });
           SCRIPT
 
+      - name: Rebuild the project cards in index.html
+        run: node scripts/build-project-cards.js
+
       - name: Commit and push changes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -129,7 +132,7 @@ jobs:
           if git diff --quiet; then
             echo "No changes to commit"
           else
-            git add portfolio_projects_public.json
+            git add portfolio_projects_public.json index.html
             git commit -m "Update YouTube view counts [automated]"
             git push https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git HEAD:${{ github.ref }}
           fi
