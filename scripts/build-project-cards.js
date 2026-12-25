@@ -39,11 +39,12 @@ function when(iso) {
 
 const visible = projects
 	.filter(p => p.visibility_recommendation === 'Projects Page (Public)' || p.visibility_recommendation === 'Homepage')
-	.sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0));
+	// Videos the workflow hasn't looked up yet have no date; they're the newest, so they go first
+	.sort((a, b) => (b.publishedAt ? new Date(b.publishedAt) : Infinity) - (a.publishedAt ? new Date(a.publishedAt) : Infinity) || 0);
 
 const cards = visible.map(p => {
 	const id = videoId(p.youtube_url);
-	const title = p.title || 'Untitled';
+	const title = p.title || 'Title loads from YouTube on the next update';
 	const img = id ? `<img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">` : '';
 	const views = p.youtube_views ? `<span>${short(p.youtube_views)} views</span>` : '';
 	return `<a class="card" href="${esc(p.youtube_url)}" target="_blank" rel="noopener">` +
