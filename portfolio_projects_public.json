@@ -232,5 +232,59 @@
     "youtube_views": 17268663,
     "title": "Can You Safely Drink Your Own Pee?",
     "publishedAt": "2025-08-01T16:01:49Z"
+  },
+  {
+    "channel": "Mark Rober",
+    "youtube_url": "https://youtu.be/Xg1ro-zG7AM",
+    "my_role": "I designed an air ramp that launches RC cars. It uses an accumulator tank and a pneumatic cylinder on a hinged wooden plank, and I worked out the cylinder geometry.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
+  },
+  {
+    "channel": "Mark Rober",
+    "youtube_url": "https://youtu.be/S7UM5lSgAg8",
+    "my_role": "I set up a wireless, headless system so we could control Chopstix, the talking piano, without being plugged in. I also worked on manipulating the MIDI data.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
+  },
+  {
+    "channel": "Mark Rober",
+    "youtube_url": "https://youtu.be/_L1Rim7-IPo",
+    "my_role": "I built a platform flipper with Teknic motors to make a big pile of money suddenly vanish. I designed it, picked all the parts and modeled it in Fusion 360.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
+  },
+  {
+    "channel": "Mark Rober",
+    "youtube_url": "https://youtu.be/26P1KyvrmjI",
+    "my_role": "I measured every block from 10 Jenga boxes and ran a statistical analysis. It showed the differences between blocks come from natural variation in the wood, not from Jenga cheating.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
+  },
+  {
+    "channel": "CrunchLabs",
+    "youtube_url": "https://youtu.be/NH-a-GQWATc",
+    "my_role": "I helped fellow engineer Ian Charnas design and build a scale that rode a weather balloon, to show that you weigh less the farther you get from Earth. The electronics had to survive freezing temperatures, so we added heaters, plus cameras to film it all, while staying under a strict weight limit. We captured the data and recovered the device after it came back down.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
+  },
+  {
+    "channel": "CrunchLabs",
+    "youtube_url": "https://youtu.be/YLXxXxddR2E",
+    "my_role": "I built a giant steel version of the Build Box crossbow toy, 12 feet wide, 8 feet long and 6 feet tall. The hardest part was making the whole top of the crossbow retract so it could fire. Latex tubing worked well as the bungee, and it launched a foam roller made to look like a Nerf dart at over 100 mph. I learned a lot about keeping the center of pressure behind the center of gravity.",
+    "visibility_recommendation": "Projects Page (Public)",
+    "youtube_views": 0,
+    "title": "",
+    "publishedAt": null
   }
 ]

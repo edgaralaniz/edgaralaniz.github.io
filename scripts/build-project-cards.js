@@ -49,14 +49,15 @@ const cards = visible.map(p => {
 	return `<a class="card" href="${esc(p.youtube_url)}" target="_blank" rel="noopener">` +
 		`<div class="thumb">${img}${views}</div>` +
 		`<h3>${esc(title)}</h3>` +
-		`<p class="meta">${when(p.publishedAt)}</p>` +
+		`<p class="meta">${[esc(p.channel), when(p.publishedAt)].filter(Boolean).join(' · ')}</p>` +
 		`<p class="role">${esc(p.my_role || '')}</p></a>`;
 });
 
 const totalViews = visible.reduce((sum, p) => sum + (p.youtube_views || 0), 0);
-const firstYear = visible.length ? new Date(visible[visible.length - 1].publishedAt).getUTCFullYear() : '';
+const years = visible.filter(p => p.publishedAt).map(p => new Date(p.publishedAt).getUTCFullYear());
+const firstYear = years.length ? Math.min(...years) : '';
 const stats = [
-	[String(visible.length), 'Builds on the channel'],
+	[String(visible.length), 'Builds on YouTube'],
 	[short(totalViews), 'Combined views on those videos'],
 	[String(firstYear), 'Year I joined the team']
 ].map(([n, label]) => `<div><dt>${label}</dt><dd>${n}</dd></div>`);

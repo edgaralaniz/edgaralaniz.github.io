@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
   schedule:
     # Run daily at 12:00 AM UTC
     - cron: '0 0 * * *'
@@ -86,6 +87,9 @@ jobs:
                   if (item.snippet) {
                     if (item.snippet.title) {
                       project.title = item.snippet.title;
+                    }
+                    if (item.snippet.channelTitle) {
+                      project.channel = item.snippet.channelTitle;
                     }
                     if (item.snippet.publishedAt) {
                       project.publishedAt = item.snippet.publishedAt;
